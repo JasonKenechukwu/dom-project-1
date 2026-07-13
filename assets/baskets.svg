@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" role="img" aria-label="Basket illustration">
+  <rect width="400" height="240" fill="#f3f4f6"/>
+  <path d="M95 105h210l-18 75H112z" fill="#d97706" opacity="0.9"/>
+  <path d="M120 90c0-25 25-45 55-45s55 20 55 45" fill="none" stroke="#7c2d12" stroke-width="10" stroke-linecap="round"/>
+  <path d="M75 105c8-5 20-8 32-8h186c12 0 24 3 32 8" fill="none" stroke="#7c2d12" stroke-width="10" stroke-linecap="round"/>
+  <path d="M140 120h120" stroke="#fcd34d" stroke-width="10" stroke-linecap="round"/>
+  <path d="M108 169h184" stroke="#7c2d12" stroke-width="8" stroke-linecap="round"/>
+</svg>

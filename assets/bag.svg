@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" role="img" aria-label="Bag illustration">
+  <rect width="400" height="240" fill="#f3f4f6"/>
+  <path d="M110 95h180l-14 96c-2 14-14 24-28 24H152c-14 0-26-10-28-24z" fill="#7c3aed"/>
+  <path d="M145 95c0-28 23-50 50-50s50 22 50 50" fill="none" stroke="#4c1d95" stroke-width="12" stroke-linecap="round"/>
+  <path d="M165 135h70" stroke="#ddd6fe" stroke-width="10" stroke-linecap="round"/>
+  <path d="M150 157h100" stroke="#ddd6fe" stroke-width="10" stroke-linecap="round"/>
+</svg>
